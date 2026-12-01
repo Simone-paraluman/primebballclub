@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+<style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      color: #222222;
+    }
+
+  
+    .header-wrapper {
+      background-color: #f6e7dc;
+      padding: 15px 30px 25px;
+    }
+
+    .top-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .logo-link {
+      display: block;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      transition: transform 0.2s ease;
+    }
+
+    .logo-link:hover {
+      transform: scale(1.06);
+    }
+
+    .logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .club-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      -webkit-text-stroke: 1.5px #000000;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.25);
+    }
+
+   
+    .nav-banner {
+      background-color: #ba7a7a;
+      border: 3px solid #000000;
+      padding: 14px 35px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .page-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 45px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 700;
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      text-decoration: underline;
+      opacity: 0.85;
+    }
+
+    
+    .hero {
+      background: linear-gradient(rgba(120, 12, 27, 0.82), rgba(107, 17, 33, 0.9)), url('hero-court.jpg') center/cover no-repeat;
+      background-color: #780c1b; /* Fallback if image isn't added yet */
+      color: #ffffff;
+      text-align: center;
+      padding: 85px 25px;
+      border-bottom: 3px solid #000000;
+    }
+
+    .hero h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 3.4rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+      -webkit-text-stroke: 1px #000000;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 32px;
+      font-size: 1.25rem;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-block;
+      padding: 14px 32px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.25rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 2px solid #000000;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: #fadadd;
+      color: #000000;
+    }
+
+    .btn-primary:hover {
+      background-color: #ffffff;
+      transform: translateY(-3px);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+      transform: translateY(-3px);
+    }
+
+    
+    .highlights-section {
+      max-width: 1150px;
+      margin: 55px auto;
+      padding: 0 25px;
+    }
+
+    .section-heading {
+      text-align: center;
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.2rem;
+      text-transform: uppercase;
+      color: #780c1b;
+      margin-bottom: 35px;
+      letter-spacing: 1px;
+    }
+
+    .cards-grid {
+      display: flex;
+      gap: 30px;
+    }
+
+    .info-card {
+      flex: 1;
+      background-color: #f6e7dc;
+      border: 3px solid #000000;
+      padding: 30px 25px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .info-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.65rem;
+      color: #780c1b;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .info-card p {
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .card-link {
+      display: inline-block;
+      background-color: #780c1b;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      padding: 10px 22px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: background-color 0.2s ease;
+    }
+
+    .card-link:hover {
+      background-color: #5c0814;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #780c1b;
+      color: #ffffff;
+      text-align: center;
+      padding: 22px 15px;
+      border-top: 3px solid #000000;
+      font-size: 0.95rem;
+    }
+
+   
+    @media (max-width: 768px) {
+      .club-title {
+        font-size: 1.6rem;
+      }
+
+      .nav-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 20px;
+      }
+
+      .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero h2 {
+        font-size: 2.3rem;
+      }
+
+      .cards-grid {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header class="header-wrapper">
+    <div class="top-brand">
+      <a href="index.html" class="logo-link" title="Prime Basketball Club Home">
+        <img src="logo.png" alt="Prime Basketball Club Logo" class="logo">
+      </a>
+      <h1 class="club-title">Prime Basketball Club</h1>
+    </div>
+
+    <nav class="nav-banner">
+      <div class="page-title">HOME</div>
+      <ul class="nav-links">
+        <li><a href="CAPSTONE_HOME.html" class="active">Home</a></li>
+        <li><a href="aboutus_bball.html">About Us</a></li>
+        <li><a href="CAPSTONE_GALLERY.html">Gallery</a></li>
+        <li><a href="bball_contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="hero">
+    <h2>TRAIN HARD. PLAY TOGETHER.</h2>
+    <p>
+      Welcome to Prime Basketball Club — building fundamentals, teamwork, sportsmanship, and competitive spirit on and off the court.
+    </p>
+    <div class="hero-buttons">
+      <a href="aboutus_bball.html" class="btn-primary">Learn About Us</a>
+      <a href="bball_contact.html" class="btn-secondary">Join the Club</a>
+    </div>
+  </section>
+
+  <!-- Three Club Highlights -->
+  <main class="highlights-section">
+    <h2 class="section-heading">What We Offer</h2>
+    <div class="cards-grid">
+
+      <div class="info-card">
+        <div>
+          <h3>Skills & Drills</h3>
+          <p>Develop core basketball fundamentals including ball handling, shooting form, passing, and defensive footwork.</p>
+        </div>
+        <a href="aboutus_bball.html" class="card-link">Our Program</a>
+      </div>
+
+      <div class="info-card">
+        <div>
+          <h3>Games & Tournaments</h3>
+          <p>Compete in friendly scrimmages, local leagues, and weekend tournaments alongside dedicated teammates.</p>
+        </div>
+        <a href="CAPSTONE_GALLERY.html" class="card-link">View Gallery</a>
+      </div>
+
+      <div class="info-card">
+        <div>
+          <h3>Leadership & Community</h3>
+          <p>Connect with our club moderator and coaches to stay updated on practice schedules, tryouts, and events.</p>
+        </div>
+        <a href="bball_contact.html" class="card-link">Contact Us</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Prime Basketball Club. All Rights Reserved. Made by Alexa Daep and Simone Pulma</p>
+  </footer>
+
+</body>
+</html>

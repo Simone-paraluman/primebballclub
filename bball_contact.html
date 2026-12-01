@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+     <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Top Cream Header Section */
+    .header-wrapper {
+      background-color: #f6e7dc;
+      padding: 15px 30px 25px;
+    }
+
+    .top-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .logo-link {
+      display: block;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      transition: transform 0.2s ease;
+    }
+
+    .logo-link:hover {
+      transform: scale(1.06);
+    }
+
+    .logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .club-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      -webkit-text-stroke: 1.5px #000000;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Bordered Dusty-Rose Navigation Bar */
+    .nav-banner {
+      background-color: #ba7a7a;
+      border: 3px solid #000000;
+      padding: 14px 35px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .page-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 45px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 700;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    /* Main Maroon Moderator Section */
+    .moderator-section {
+      background-color: #780c1b;
+      padding: 35px 20px 30px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .moderator-photo-frame {
+      display: inline-block;
+      background-color: #ffffff;
+      padding: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      margin-bottom: 18px;
+    }
+
+    .moderator-photo-frame img {
+      width: 240px;
+      height: 310px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .moderator-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .moderator-role {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    /* Bottom Clickable Social / Contact Cards */
+    .contact-cards-container {
+      background-color: #ffffff;
+      padding: 35px 25px 45px;
+      display: flex;
+      justify-content: space-between;
+      gap: 35px;
+    }
+
+    .contact-card {
+      flex: 1;
+      background-color: #780c1b;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      height: 130px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .contact-card:hover {
+      background-color: #5c0814;
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Responsive Adjustments for Mobile */
+    @media (max-width: 768px) {
+      .club-title {
+        font-size: 1.6rem;
+      }
+
+      .nav-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 20px;
+      }
+
+      .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .contact-cards-container {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .contact-card {
+        height: 95px;
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header & Navigation -->
+  <header class="header-wrapper">
+    <div class="top-brand">
+      <a href="index.html" class="logo-link" title="Back to Home">
+        <img src="logo.png" alt="Prime Basketball Club Logo" class="logo">
+      </a>
+      <h1 class="club-title">Prime Basketball Club</h1>
+    </div>
+
+    <nav class="nav-banner">
+      <div class="page-title">CONTACT US</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus_bball.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Club Moderator Showcase -->
+  <section class="moderator-section">
+    <div class="moderator-photo-frame">
+      <img src="cj.jpg" alt="Sir. Charlou John Saliwan">
+    </div>
+    <h2 class="moderator-name">SIR. CHARLOU JOHN SALIWAN</h2>
+    <p class="moderator-role">CLUB MODERATOR</p>
+  </section>
+
+ 
+  <section class="contact-cards-container">
+    
+    <a href="https://www.facebook.com/charlou.saliwan" target="_blank" rel="noopener noreferrer" class="contact-card">
+      FACEBOOK
+    </a>
+
+    
+    <a href="mailto:cjsaliwan@csr.edu.ph" class="contact-card">
+      EMAIL
+    </a>
+
+    
+    <a href="https://www.instagram.com/tsarlu07?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="contact-card">
+      INSTAGRAM
+    </a>
+  </section>
+
+</body>
+</html>
+</body>
+</html>

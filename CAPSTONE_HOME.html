@@ -1,0 +1,169 @@
+<html>
+<head>
+<title>Prime Basketball Club</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f0dc;
+    width: 100%;
+}
+
+/* TOP NAVIGATION */
+header {
+    width: 100%;
+    height: 75px;
+    background: #bd5558;
+    border: 2px solid #853b40;
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid #e6b5a0;
+}
+
+/* MAIN TITLE */
+.title-section {
+    width: 100%;
+    padding: 18px 25px;
+    background: #f8f0dc;
+}
+
+.main-title {
+    width: 100%;
+    background: #dcaeaa;
+    border: 5px solid #352525;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    font-size: clamp(30px, 6vw, 75px);
+    font-weight: 900;
+    color: #fffaf0;
+    -webkit-text-stroke: 2px #302020;
+    text-shadow: 3px 3px #302020;
+}
+
+/* MAIN CONTENT */
+.content {
+    width: 100%;
+    min-height: calc(100vh - 175px);
+    background: #a73543;
+    border: 5px solid #702c35;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 30px;
+}
+
+/* LEFT SIDE */
+.left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.welcome {
+    background: #fff3e9;
+    border: 5px solid #382323;
+    padding: 18px 10px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 45px);
+    font-weight: bold;
+    color: #211616;
+}
+
+.description {
+    background: #e8b5b6;
+    border: 5px solid #382323;
+    padding: 20px;
+    font-family: "Courier New", monospace;
+    font-size: clamp(15px, 1.9vw, 26px);
+    font-weight: bold;
+    line-height: 1.55;
+    color: #261919;
+}
+
+/* RIGHT SIDE PHOTOS */
+.right-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.team-photo {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 6px solid #302323;
+    border-radius: 18px;
+}
+
+</style>
+</head>
+
+<body>
+
+    <header class="top-bar">
+    <!-- Replace "index.html" with your main website URL if needed -->
+    <a href="index.html" class="logo-link" title="Back to Home">
+      <img src="logo.png" alt="Prime Basketball Club Logo" class="logo">
+    </a>
+    <h2 class="club-title">Prime Basketball Club</h2>
+  
+</header>
+
+<section class="title-section">
+    <h1 class="main-title">
+        PRIME BASKETBALL CLUB
+    </h1>
+</section>
+
+<main class="content">
+
+    <section class="left-content">
+
+        <h2 class="welcome">
+            WELCOME ROSENIANS!
+        </h2>
+
+        <div class="description">
+            Where passion meets dedication,
+            teamwork builds connections, and every
+            player gets the opportunity to grow!
+            Prime Basketball Club is a school-based
+            basketball club of Colegio de Sta. Rosa
+            Makati, bringing together students who
+            share a passion for basketball. We aim
+            to develop basketball skills, promote
+            teamwork and discipline, and encourage
+            sportsmanship while making every
+            moment on and off the court enjoyable.
+        </div>
+
+    </section>
+
+    <section class="right-content">
+
+        <img src="https://scontent.fmnl4-1.fna.fbcdn.net/v/t1.15752-9/914278657_1344804244371371_6047893103340131787_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=cPcSedbw2j8Q7kNvwGvgVyo&_nc_oc=AdrcWTp4cGlUK3T_52LddbiDelxqj4oo_qe3U7FKxzAxewcuDBjT1SUbJyChgcaEJP1N8gSieosi-8N-b3psq6Nd&_nc_zt=23&_nc_ht=scontent.fmnl4-1.fna&_nc_ss=7b7a8&oh=03_Q7cD7AE2prx3ek91Aqjobpthn_tgApr89u0pSc384S4qdr5tbg&oe=6B35FE7C" class="team-photo">
+
+        <img src="https://scontent.fmnl25-3.fna.fbcdn.net/v/t1.15752-9/917000459_1360314562841252_4117490736815325984_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=q0lQcUQwZo4Q7kNvwEvZYY2&_nc_oc=AdpwUYke9aVGAYqgEWMhvpUPRJYev6HZ-dW5ra3xs5-PJCP3xT-Ew9_Z6GchBEtM7MyTUjQWlMxRDlQvKygPuMi2&_nc_zt=23&_nc_ht=scontent.fmnl25-3.fna&_nc_ss=7b7a8&oh=03_Q7cD7AFUT2N2YqiH-kUWyO-Mnd5AasRjDS0-6pwDqT7r0n5F2g&oe=6B35EF54" class="team-photo">
+
+    </section>
+
+</main>
+
+</body>
+</html>

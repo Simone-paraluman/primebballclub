@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+ <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #6b1121; /* Deep maroon background */
+      color: #ffffff;
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    /* Top Header Section */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 16px 24px;
+    }
+
+    .logo-link {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: block;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .logo-link:hover {
+      transform: translateY(-50%) scale(1.06);
+      opacity: 0.9;
+    }
+
+    .logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .club-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    /* Full-Width Pink Banner */
+    .about-banner {
+      background-color: #fadadd; /* Light pink bar */
+      border-top: 2px solid #000000;
+      border-bottom: 2px solid #000000;
+      padding: 12px 0;
+      text-align: center;
+    }
+
+    .about-banner h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 4.2rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #ffffff;
+      /* Creates the thin black outline around the white letters */
+      -webkit-text-stroke: 1.5px #000000;
+      text-transform: uppercase;
+    }
+
+    /* Main Content Grid */
+    .content-container {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    .image-box {
+      flex: 1;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .text-box {
+      flex: 1.1;
+    }
+
+    .intro-text {
+      font-size: 1.85rem;
+      line-height: 1.3;
+    }
+
+    .body-text {
+      font-size: 1.45rem;
+      line-height: 1.35;
+    }
+
+    /* Responsive layout for mobile screens */
+    @media (max-width: 768px) {
+      .logo-link {
+        position: static;
+        transform: none;
+        margin-right: 12px;
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-link:hover {
+        transform: scale(1.06);
+      }
+
+      .club-title {
+        font-size: 1.3rem;
+      }
+
+      .about-banner h1 {
+        font-size: 2.8rem;
+      }
+
+      .row {
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      /* Keeps the image below the text on mobile for the second row */
+      .row.reverse-mobile {
+        flex-direction: column-reverse;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-bar">
+    <!-- Replace "index.html" with your main website URL if needed -->
+    <a href="index.html" class="logo-link" title="Back to Home">
+      <img src="logo.png" alt="Prime Basketball Club Logo" class="logo">
+    </a>
+    <h2 class="club-title">Prime Basketball Club</h2>
+  </header>
+
+  <!-- Pink Title Banner -->
+  <section class="about-banner">
+    <h1>ABOUT US</h1>
+  </section>
+
+  <!-- Alternating Content Rows -->
+  <main class="content-container">
+    
+    <!-- Row 1: Image Left, Text Right -->
+    <div class="row">
+      <div class="image-box">
+        <img src="bball.jpeg" alt="Players practicing drills on an outdoor court">
+      </div>
+      <div class="text-box">
+        <p class="intro-text">
+          Where players practice basketball skills, compete in games or tournaments, and build teamwork, leadership, and fitness
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 2: Text Left, Image Right -->
+    <div class="row reverse-mobile">
+      <div class="text-box">
+        <p class="body-text">
+          Members learn core fundamentals like dribbling, passing, shooting, and defense through drills and scrimmages. We organize friendly matches, leagues, or regional and weekend tournaments against other teams. Beyond basketball, clubs emphasize discipline, communication, sportsmanship, and leadership.
+        </p>
+      </div>
+      <div class="image-box">
+        <img src="ball.jpeg" alt="Members practicing dribbling drills">
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
+
+
+</body>
+</html>

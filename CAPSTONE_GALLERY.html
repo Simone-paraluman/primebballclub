@@ -1,0 +1,183 @@
+<html>
+<head>
+<title>Prime Basketball Club - Gallery</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f8eee5;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #f5e9df;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 25px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.site-title {
+    font-size: 25px;
+    color: #843d48;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #573d3d;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b13e43;
+}
+
+/* GALLERY BACKGROUND */
+.gallery-container {
+    min-height: calc(100vh - 69px);
+    padding: 15px;
+    background: linear-gradient(
+        135deg,
+        #b72f3c,
+        #ed493f,
+        #a51d27
+    );
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+}
+
+/* LEFT COLUMN */
+.left-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left-gallery img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    border: 6px solid #f4d98c;
+}
+
+/* RIGHT COLUMN */
+.right-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.right-gallery img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    border: 6px solid #f4d98c;
+}
+
+/* TEXT BOX */
+.gallery-text {
+    flex: 1;
+    min-height: 180px;
+    border: 3px solid #f4d98c;
+    border-radius: 15px;
+    padding: 25px;
+    background: rgba(90, 12, 15, 0.35);
+    color: white;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="top-bar">
+    <!-- Replace "index.html" with your main website URL if needed -->
+    <a href="index.html" class="logo-link" title="Back to Home">
+      <img src="logo.png" alt="Prime Basketball Club Logo" class="logo">
+    </a>
+    <h2 class="club-title">Prime Basketball Club</h2>
+  
+
+        <h1 class="site-title">
+            PRIME BASKETBALL CLUB
+        </h1>
+    </div>
+
+    <nav>
+        <a href="CAPSTONE_HOME.html">Home</a>
+        <a href="aboutus_bball.html">About</a>
+        <a href="CAPSTONE_GALLERY.html">Gallery</a>
+        <a href="bball_contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<!-- GALLERY -->
+<main class="gallery-container">
+
+    <!-- LEFT SIDE -->
+    <section class="left-gallery">
+
+        <img src="CAPSTONE_PHOTO2.png">
+
+        <img src="CAPSTONE_PHOTO3.png">
+
+    </section>
+
+    <!-- RIGHT SIDE -->
+    <section class="right-gallery">
+
+        <img src="CAPSTONE_PHOTO4.png">
+
+        <img src="CAPSTONE_PHOTO5.jpg">
+
+        <div class="gallery-text">
+            <p>
+Every picture tells a story, and every moment on the court represents hard work, dedication, and passion. Welcome to the gallery of Prime Basketball Club, where we showcase the unforgettable experiences, achievements, and memories of our basketball community.
+
+Beyond every game and practice lies a team built on trust, discipline, and teamwork. Each player brings their own strengths, determination, and love for the sport, creating an environment where everyone is encouraged to learn, improve, and grow.
+
+At Prime Basketball Club, basketball is more than just a sport. It is an opportunity to build friendships, develop leadership, overcome challenges, and create lasting memories. From intense training sessions to exciting games, every experience reminds us of the importance of perseverance and sportsmanship.
+
+These photographs capture not only the moments we share but also the dedication and unity that make our club special. Together, we continue to learn, play, and strive for excellence.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
